@@ -46,7 +46,7 @@ flowchart LR
 
 ## Status
 
-Verified on 2026-10-27 on a self-hosted n8n with real Gemini calls: the four sample emails landed in the expected lanes (urgent, important, routine with a drafted reply, newsletter), with Discord and Gmail actions disabled for the test; 10 local tests passing.
+Verified on 2026-10-27 on a self-hosted n8n with real Gemini calls: the four sample emails landed in the expected lanes (urgent, important, routine with a drafted reply, newsletter), with Discord and Gmail actions disabled for the test.
 
 ## License
 
